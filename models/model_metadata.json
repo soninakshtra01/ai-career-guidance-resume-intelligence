@@ -1,0 +1,32 @@
+{
+  "best_classifier": "Logistic Regression",
+  "classifier_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Test_Accuracy": 1.0,
+      "Test_Precision": 1.0,
+      "Test_Recall": 1.0,
+      "Test_F1_Score": 1.0
+    },
+    {
+      "Model": "LinearSVC",
+      "Test_Accuracy": 1.0,
+      "Test_Precision": 1.0,
+      "Test_Recall": 1.0,
+      "Test_F1_Score": 1.0
+    },
+    {
+      "Model": "Multinomial Naive Bayes",
+      "Test_Accuracy": 1.0,
+      "Test_Precision": 1.0,
+      "Test_Recall": 1.0,
+      "Test_F1_Score": 1.0
+    }
+  ],
+  "ranking_metrics": {
+    "Top-1 Accuracy": 1.0,
+    "Top-3 Recall": 1.0,
+    "MRR": 1.0
+  },
+  "dataset_note": "Curated synthetic benchmark (150 resumes across 10 roles) for reproducible offline evaluation."
+}

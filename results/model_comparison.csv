@@ -1,0 +1,4 @@
+Model,Test_Accuracy,Test_Precision,Test_Recall,Test_F1_Score
+Logistic Regression,1.0,1.0,1.0,1.0
+LinearSVC,1.0,1.0,1.0,1.0
+Multinomial Naive Bayes,1.0,1.0,1.0,1.0

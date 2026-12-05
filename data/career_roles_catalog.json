@@ -1,0 +1,92 @@
+[
+  {
+    "role": "Machine Learning Engineer",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "description": "Design, train, evaluate, and deploy production machine learning models, feature pipelines, and scalable inference services using Python, Scikit-learn, PyTorch, TensorFlow, and MLOps tooling.",
+    "required_skills": ["python", "machine learning", "scikit-learn", "pandas", "numpy", "sql", "git"],
+    "preferred_skills": ["pytorch", "tensorflow", "docker", "fastapi", "mlflow", "deep learning", "nlp"],
+    "education_keywords": ["computer science", "ai", "ml", "data science", "btech", "b.e", "mtech"],
+    "learning_path": ["Python & Linear Algebra", "Scikit-learn & Feature Engineering", "Deep Learning (PyTorch/TensorFlow)", "Docker & Model Deployment (FastAPI)"]
+  },
+  {
+    "role": "Data Scientist",
+    "domain": "Data Science & Analytics",
+    "description": "Analyze complex datasets, perform statistical hypothesis testing, build predictive models, and communicate actionable insights through data visualization and storytelling.",
+    "required_skills": ["python", "pandas", "numpy", "sql", "statistics", "machine learning", "data visualization"],
+    "preferred_skills": ["scikit-learn", "matplotlib", "seaborn", "tableau", "power bi", "a/b testing", "nlp"],
+    "education_keywords": ["data science", "statistics", "computer science", "mathematics", "btech"],
+    "learning_path": ["SQL & Exploratory Data Analysis", "Probability & Statistics", "Predictive Modeling", "Visualization & Business Storytelling"]
+  },
+  {
+    "role": "Data Analyst",
+    "domain": "Business Intelligence & Analytics",
+    "description": "Clean, query, and visualize structured business data to build KPI reports, dashboards, and trend analyses using SQL, Excel, Python, Power BI, or Tableau.",
+    "required_skills": ["sql", "excel", "python", "pandas", "data visualization", "statistics"],
+    "preferred_skills": ["power bi", "tableau", "matplotlib", "seaborn", "etl", "communication"],
+    "education_keywords": ["computer science", "business analytics", "statistics", "bca", "btech"],
+    "learning_path": ["Advanced SQL & Joins", "Excel & Data Cleaning", "BI Tools (Power BI / Tableau)", "Python Pandas & Reporting"]
+  },
+  {
+    "role": "NLP / Generative AI Engineer",
+    "domain": "Artificial Intelligence & NLP",
+    "description": "Build text processing pipelines, semantic search, RAG systems, and LLM-powered applications using NLP libraries, embeddings, vector databases, and Gemini or OpenAI APIs.",
+    "required_skills": ["python", "nlp", "machine learning", "llm", "prompt engineering", "git"],
+    "preferred_skills": ["nltk", "spacy", "hugging face", "langchain", "pytorch", "fastapi", "rag", "tf-idf"],
+    "education_keywords": ["ai", "nlp", "computer science", "btech", "mtech"],
+    "learning_path": ["Text Preprocessing (NLTK/spaCy)", "TF-IDF & Embeddings", "Transformers & Fine-Tuning", "LLM APIs, RAG & Prompt Engineering"]
+  },
+  {
+    "role": "Backend Software Engineer",
+    "domain": "Software Engineering",
+    "description": "Architect and maintain server-side APIs, databases, authentication systems, and microservices with high reliability, testing, and clean software design.",
+    "required_skills": ["python", "java", "sql", "rest api", "git", "data structures"],
+    "preferred_skills": ["fastapi", "django", "flask", "postgresql", "docker", "redis", "unit testing", "linux"],
+    "education_keywords": ["computer science", "software engineering", "it", "btech", "mca"],
+    "learning_path": ["Data Structures & Algorithms", "REST APIs (FastAPI/Django/Spring)", "Relational Databases & SQL", "Docker, Testing & System Design"]
+  },
+  {
+    "role": "Full Stack Developer",
+    "domain": "Web & Application Development",
+    "description": "Develop end-to-end web applications covering responsive frontend interfaces, backend APIs, database schemas, and cloud deployment.",
+    "required_skills": ["javascript", "html", "css", "react", "node.js", "sql", "git"],
+    "preferred_skills": ["typescript", "python", "mongodb", "postgresql", "rest api", "docker", "tailwind"],
+    "education_keywords": ["computer science", "web development", "it", "btech", "bca"],
+    "learning_path": ["HTML, CSS & Modern JavaScript", "React & State Management", "Node.js / Python Backend APIs", "Databases & Full-Stack Deployment"]
+  },
+  {
+    "role": "Cloud & DevOps Engineer",
+    "domain": "Cloud Infrastructure & DevOps",
+    "description": "Automate CI/CD pipelines, manage containerized workloads, provision infrastructure as code, and monitor production reliability on AWS, GCP, or Azure.",
+    "required_skills": ["linux", "docker", "git", "ci/cd", "aws", "python"],
+    "preferred_skills": ["kubernetes", "terraform", "bash", "ansible", "gcp", "azure", "monitoring", "networking"],
+    "education_keywords": ["computer science", "cloud computing", "it", "btech"],
+    "learning_path": ["Linux & Networking Fundamentals", "Git & CI/CD (GitHub Actions)", "Docker & Kubernetes", "AWS/GCP & Terraform"]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "domain": "Information Security",
+    "description": "Monitor security events, perform vulnerability assessments, analyze network traffic, and enforce secure coding and access control practices.",
+    "required_skills": ["networking", "linux", "cybersecurity", "python", "vulnerability assessment"],
+    "preferred_skills": ["wireshark", "nmap", "siem", "owasp", "penetration testing", "cryptography", "bash"],
+    "education_keywords": ["cybersecurity", "computer science", "information security", "btech"],
+    "learning_path": ["Networking (TCP/IP) & Linux", "OWASP Top 10 & Web Security", "SIEM & Packet Analysis", "Ethical Hacking & Incident Response"]
+  },
+  {
+    "role": "Data Engineer",
+    "domain": "Data Engineering & Big Data",
+    "description": "Build reliable ETL/ELT data pipelines, data warehouses, and batch or streaming data workflows supporting analytics and machine learning teams.",
+    "required_skills": ["python", "sql", "etl", "data warehousing", "git"],
+    "preferred_skills": ["apache spark", "airflow", "kafka", "aws", "postgresql", "docker", "pandas"],
+    "education_keywords": ["computer science", "data engineering", "btech"],
+    "learning_path": ["Advanced SQL & Data Modeling", "Python ETL & Workflow Orchestration (Airflow)", "Distributed Processing (Spark)", "Cloud Data Warehouses"]
+  },
+  {
+    "role": "Android / Mobile App Developer",
+    "domain": "Mobile Engineering",
+    "description": "Build responsive, offline-capable mobile applications with clean architecture, REST API integration, and automated UI/unit tests.",
+    "required_skills": ["kotlin", "java", "android", "git", "rest api"],
+    "preferred_skills": ["jetpack compose", "flutter", "dart", "firebase", "sqlite", "mvvm", "unit testing"],
+    "education_keywords": ["computer science", "mobile development", "btech", "bca"],
+    "learning_path": ["Kotlin / Dart Fundamentals", "UI Layouts & State Management", "Local Storage & REST APIs", "Testing & Play Store Deployment"]
+  }
+]

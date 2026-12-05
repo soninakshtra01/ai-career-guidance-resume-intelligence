@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2026-12-05T23:20:38",
+    "task": "resume_improvements",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\nTask: Provide 5 specific, actionable resume improvement suggestions strictly based on the resume profile above. Focus on structure, clarity, missing sections, and alignment with the target JD (if provided). Do not invent facts.",
+    "response_preview": "[Gemini API Not Configured - Showing Grounded Offline Fallback]\nTo enable live Gemini responses, set GEMINI_API_KEY in your .env file.\n\n1. Quantify project outcomes: Add measurable results (accuracy, latency, users) to your existing project descriptions where you actually measured them.\n2. Skills organization: You currently list 4 detected technical skills; group them into Languages, Frameworks/Libraries, and Tools for faster recruiter scanning.\n3. Action verbs: Start each project and internship bullet with strong action verbs (Built, Implemented, Evaluated, Automated).\n4. GitHub & Portfolio links: Ensure working repository links are clearly visible in the header.\n5. Tailor your summary: Align your top 2-line objective with your primary target role."
+  },
+  {
+    "timestamp": "2026-12-05T23:20:39",
+    "task": "tailored_summary",
+    "model": "gemini-2.5-flash",
+    "used_live_api": true,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\nTask: Write a crisp 3-sentence professional resume summary tailored to 'ML Engineer', referencing only verified degrees, skills, and projects from the profile.",
+    "response_preview": "Mocked Gemini career guidance grounded in Python and Scikit-learn."
+  },
+  {
+    "timestamp": "2026-12-05T23:20:39",
+    "task": "chatbot_turn",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\n=== RECENT CONVERSATION ===\nNone\n\nUSER QUESTION: What should I learn next?\n\nAnswer clearly, concisely, and strictly grounded in the candidate's profile.",
+    "response_preview": "[Gemini API Unavailable (RuntimeError: Quota exceeded) - Showing Grounded Offline Fallback]\n\nBased on your extracted skills (git, pandas, python, scikit-learn), your strongest alignment is with your top matched role. To strengthen your profile for 'What should I learn next?', focus on closing key gaps (core domain tools) and showcasing measurable project outcomes on your resume."
+  },
+  {
+    "timestamp": "2026-12-05T23:21:36",
+    "task": "resume_improvements",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Ananya Verma\nDegrees           : B.Tech\nTechnical Skills  : git, machine learning, matplotlib, nlp, nltk, numpy, pandas, python, scikit-learn, seaborn, sql, tensorflow, tf-idf\nSoft Skills       : communication, problem solving, teamwork\nCertifications    : Machine Learning Specialization - Coursera\nProjects          : Student Performance Prediction System using Python, Scikit-learn, and Pandas; Resume Keyword Analyzer using NLTK and TF-IDF Cosine Similarity\nExperience        : AI/ML Intern at TechLab (May 2025 - Jul 2025) - Bu",
+    "response_preview": "[Gemini API Not Configured - Showing Grounded Offline Fallback]\nTo enable live Gemini responses, set GEMINI_API_KEY in your .env file.\n\n1. Quantify project outcomes: Add measurable results (accuracy, latency, users) to your existing project descriptions where you actually measured them.\n2. Skills organization: You currently list 13 detected technical skills; group them into Languages, Frameworks/Libraries, and Tools for faster recruiter scanning.\n3. Action verbs: Start each project and internship bullet with strong action verbs (Built, Implemented, Evaluated, Automated).\n4. GitHub & Portfolio links: Ensure working repository links are clearly visible in the header.\n5. Address JD skill gaps: Build a small verifiable project demonstrating docker, fastapi, pytorch, spacy."
+  },
+  {
+    "timestamp": "2026-12-05T23:21:36",
+    "task": "learning_roadmap",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Ananya Verma\nDegrees           : B.Tech\nTechnical Skills  : git, machine learning, matplotlib, nlp, nltk, numpy, pandas, python, scikit-learn, seaborn, sql, tensorflow, tf-idf\nSoft Skills       : communication, problem solving, teamwork\nCertifications    : Machine Learning Specialization - Coursera\nProjects          : Student Performance Prediction System using Python, Scikit-learn, and Pandas; Resume Keyword Analyzer using NLTK and TF-IDF Cosine Similarity\nExperience        : AI/ML Intern at TechLab (May 2025 - Jul 2025) - Bu",
+    "response_preview": "[Gemini API Not Configured - Showing Grounded Offline Fallback]\nTo enable live Gemini responses, set GEMINI_API_KEY in your .env file.\n\nWeek 1: Core Foundations - Review fundamentals of docker, fastapi.\nWeek 2: Hands-on Practice - Complete guided exercises on pytorch, spacy.\nWeek 3: Mini-Project - Build a small GitHub project combining your existing skills with docker, fastapi, pytorch, spacy.\nWeek 4: Resume & Interview Prep - Document the project cleanly and practice role-specific questions."
+  },
+  {
+    "timestamp": "2026-12-05T23:21:36",
+    "task": "chatbot_turn",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Ananya Verma\nDegrees           : B.Tech\nTechnical Skills  : git, machine learning, matplotlib, nlp, nltk, numpy, pandas, python, scikit-learn, seaborn, sql, tensorflow, tf-idf\nSoft Skills       : communication, problem solving, teamwork\nCertifications    : Machine Learning Specialization - Coursera\nProjects          : Student Performance Prediction System using Python, Scikit-learn, and Pandas; Resume Keyword Analyzer using NLTK and TF-IDF Cosine Similarity\nExperience        : AI/ML Intern at TechLab (May 2025 - Jul 2025) - Bu",
+    "response_preview": "[Gemini API Not Configured - Showing Grounded Offline Fallback]\nTo enable live Gemini responses, set GEMINI_API_KEY in your .env file.\n\nBased on your extracted skills (git, machine learning, matplotlib, nlp, nltk), your strongest alignment is with Machine Learning Engineer. To strengthen your profile for 'What skills should I learn next for ML Engineer?', focus on closing key gaps (none) and showcasing measurable project outcomes on your resume."
+  },
+  {
+    "timestamp": "2026-12-05T23:22:56",
+    "task": "resume_improvements",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\nTask: Provide 5 specific, actionable resume improvement suggestions strictly based on the resume profile above. Focus on structure, clarity, missing sections, and alignment with the target JD (if provided). Do not invent facts.",
+    "response_preview": "[Gemini API Not Configured - Showing Grounded Offline Fallback]\nTo enable live Gemini responses, set GEMINI_API_KEY in your .env file.\n\n1. Quantify project outcomes: Add measurable results (accuracy, latency, users) to your existing project descriptions where you actually measured them.\n2. Skills organization: You currently list 4 detected technical skills; group them into Languages, Frameworks/Libraries, and Tools for faster recruiter scanning.\n3. Action verbs: Start each project and internship bullet with strong action verbs (Built, Implemented, Evaluated, Automated).\n4. GitHub & Portfolio links: Ensure working repository links are clearly visible in the header.\n5. Tailor your summary: Align your top 2-line objective with your primary target role."
+  },
+  {
+    "timestamp": "2026-12-05T23:22:57",
+    "task": "tailored_summary",
+    "model": "gemini-2.5-flash",
+    "used_live_api": true,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\nTask: Write a crisp 3-sentence professional resume summary tailored to 'ML Engineer', referencing only verified degrees, skills, and projects from the profile.",
+    "response_preview": "Mocked Gemini career guidance grounded in Python and Scikit-learn."
+  },
+  {
+    "timestamp": "2026-12-05T23:22:57",
+    "task": "chatbot_turn",
+    "model": "gemini-2.5-flash",
+    "used_live_api": false,
+    "prompt_preview": "=== CANDIDATE RESUME PROFILE (GROUND TRUTH) ===\nCandidate Label   : Test Candidate\nDegrees           : B.Tech\nTechnical Skills  : git, pandas, python, scikit-learn\nSoft Skills       : None detected\nCertifications    : None listed\nProjects          : Built CLI Resume Analyzer in Python\nExperience        : None listed\nInterests         : AI\n\n=== RECENT CONVERSATION ===\nNone\n\nUSER QUESTION: What should I learn next?\n\nAnswer clearly, concisely, and strictly grounded in the candidate's profile.",
+    "response_preview": "[Gemini API Unavailable (RuntimeError: Quota exceeded) - Showing Grounded Offline Fallback]\n\nBased on your extracted skills (git, pandas, python, scikit-learn), your strongest alignment is with your top matched role. To strengthen your profile for 'What should I learn next?', focus on closing key gaps (core domain tools) and showcasing measurable project outcomes on your resume."
+  }
+]

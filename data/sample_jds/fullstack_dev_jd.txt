@@ -1,0 +1,13 @@
+Role: Full Stack Software Developer
+Location: Remote / India
+
+Responsibilities:
+- Build responsive frontend interfaces with HTML, CSS, JavaScript, TypeScript, and React.
+- Design scalable backend REST APIs using Node.js or Python (FastAPI/Django).
+- Manage relational and NoSQL databases (PostgreSQL, MongoDB) and write optimized SQL queries.
+- Write unit and integration tests and deploy containerized services with Docker and CI/CD.
+
+Required Qualifications:
+- Bachelor's degree in Computer Science or related field.
+- Proficiency in JavaScript, React, Node.js, HTML, CSS, SQL, REST APIs, and Git.
+- Preferred: TypeScript, Docker, PostgreSQL, MongoDB, unit testing.

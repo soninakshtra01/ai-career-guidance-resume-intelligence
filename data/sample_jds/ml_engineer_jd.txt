@@ -1,0 +1,15 @@
+Role: Junior Machine Learning Engineer
+Location: Bengaluru / Hybrid
+
+Responsibilities:
+- Build, train, and evaluate supervised machine learning models using Python and Scikit-learn.
+- Perform data cleaning, feature engineering, and exploratory data analysis with Pandas and NumPy.
+- Develop NLP text classification and semantic similarity pipelines.
+- Package models and expose inference endpoints using FastAPI and Docker.
+- Collaborate with engineering teams using Git version control and SQL databases.
+
+Required Qualifications:
+- B.Tech / B.E. in Computer Science, AI/ML, or Data Science.
+- Strong proficiency in Python, Scikit-learn, Pandas, NumPy, SQL, and Git.
+- Hands-on experience with machine learning evaluation metrics (accuracy, precision, recall, F1-score).
+- Preferred: PyTorch or TensorFlow, NLP (NLTK/spaCy), Docker, FastAPI, MLflow.
